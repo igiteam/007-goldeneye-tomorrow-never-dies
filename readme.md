@@ -83,6 +83,9 @@ A remake of *Tomorrow Never Dies* rebuilt in the 007 GoldenEye decompilation pro
 
 [![007-goldeneye-the-world-is-not-enough-n64](https://raw.githubusercontent.com/igiteam/007-goldeneye-tomorrow-never-dies/refs/heads/main/007-the-world-is-not-enough.png)](https://vimm.net/vault/40285)
 
+[![007-nightfire](https://raw.githubusercontent.com/igiteam/007-goldeneye-tomorrow-never-dies/refs/heads/main/nightfire1.png)](https://raw.githubusercontent.com/igiteam/007-goldeneye-tomorrow-never-dies/refs/heads/main/nightfire1.png)
+
+[![007-nightfire-psx](https://raw.githubusercontent.com/igiteam/007-goldeneye-tomorrow-never-dies/refs/heads/main/nightfire.png)](https://vimm.net/vault/8562)
 
 
 ## Dev Environment
